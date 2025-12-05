@@ -37,7 +37,7 @@ def get_tomorrow_events():
     response.raise_for_status()
     
     cal = Calendar.from_ical(response.content)
-    target_date = (datetime.now() + timedelta(days=4)).date()
+    target_date = (datetime.now() + timedelta(days=1)).date()
     
     events = []
     for component in cal.walk():
